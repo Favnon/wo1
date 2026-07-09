@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สถาปัตยกรรมและประเภทของแพลตฟอร์มระบบให้บริการ</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', 'Tahoma', sans-serif;
+            background: linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .container {
+            max-width: 820px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 16px;
+            padding: 48px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .logo {
+            font-size: 44px;
+            margin-bottom: 8px;
+        }
+        h1 {
+            font-size: 28px;
+            background: linear-gradient(90deg, #4facfe, #00f2fe);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 8px;
+            line-height: 1.4;
+        }
+        .subtitle {
+            color: #b8d4e0;
+            font-size: 15px;
+            margin-bottom: 32px;
+        }
+        .badges {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-bottom: 32px;
+        }
+        .badge {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+            color: #4facfe;
+            border: 1px solid rgba(79, 172, 254, 0.3);
+        }
+        .section {
+            margin-bottom: 28px;
+        }
+        .section h2 {
+            font-size: 18px;
+            color: #4facfe;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .section p, .section li {
+            color: #d1e0e8;
+            line-height: 1.7;
+            font-size: 15px;
+        }
+        .section ul {
+            padding-left: 20px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            margin-top: 12px;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.06);
+            border-radius: 10px;
+            padding: 14px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        .card strong {
+            color: #00f2fe;
+            display: block;
+            margin-bottom: 4px;
+            font-size: 14px;
+        }
+        .card span {
+            font-size: 13px;
+            color: #b8d4e0;
+        }
+        .links {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-top: 24px;
+        }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 24px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            transition: transform 0.2s;
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+        }
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.1);
+            color: #fff;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .footer {
+            margin-top: 32px;
+            padding-top: 24px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #6c8a9a;
+            font-size: 13px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">🏗️</div>
+        <h1>สถาปัตยกรรมและประเภทของแพลตฟอร์มระบบให้บริการ</h1>
+        <p class="subtitle">CSI204 ดิจิทัลแพลตฟอร์มสำหรับพัฒนาซอฟต์แวร์ — แผนการเรียนครั้งที่ 3</p>
+
+        <div class="badges">
+            <span class="badge">Cloud Platform</span>
+            <span class="badge">Microservices</span>
+            <span class="badge">Web Platform</span>
+            <span class="badge">Mobile</span>
+            <span class="badge">CSI204</span>
+        </div>
+
+        <div class="section">
+            <h2>🎯 เกี่ยวกับเอกสารนี้</h2>
+            <p>
+                เอกสารสรุปความรู้เรื่องสถาปัตยกรรมแพลตฟอร์มดิจิทัล และประเภทของแพลตฟอร์มระบบให้บริการ
+                จัดทำขึ้นตาม Workshop #1: Project Documentation with GitHub โดยใช้ Markdown, SourceTree
+                และ Mermaid Diagram ในการนำเสนอเนื้อหา
+            </p>
+        </div>
+
+        <div class="section">
+            <h2>📚 หัวข้อที่ครอบคลุม</h2>
+            <div class="grid">
+                <div class="card">
+                    <strong>☁️ Cloud Platform</strong>
+                    <span>AWS, Azure, GCP — IaaS/PaaS/SaaS</span>
+                </div>
+                <div class="card">
+                    <strong>🌐 Web Platform</strong>
+                    <span>CMS, E-commerce, Web Framework</span>
+                </div>
+                <div class="card">
+                    <strong>📱 Mobile Applications</strong>
+                    <span>iOS, Android, Cross-Platform</span>
+                </div>
+                <div class="card">
+                    <strong>💬 Social Media Platforms</strong>
+                    <span>Facebook, LINE, TikTok API</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>📄 เอกสารประกอบ</h2>
+            <div class="links">
+                <a href="./README.md" class="btn btn-secondary">📘 README</a>
+                <a href="./analysis-design.md" class="btn btn-secondary">📊 Analysis & Design</a>
+                <a href="./diagram.md" class="btn btn-secondary">🗺️ Architecture Diagram</a>
+            </div>
+        </div>
+
+        <div class="footer">
+            CSI204: Digital Platform for Software Development — SPU
+        </div>
+    </div>
+</body>
+</html>
